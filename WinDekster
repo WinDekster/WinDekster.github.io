@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <title>Мой чёрный сайт</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <style>
+    html,body {
+      height:100%;
+      margin:0;
+      background:#000;
+      color:#fff;
+      font-family: Arial, sans-serif;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      flex-direction:column;
+    }
+    a { color: #bbb; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <h1>Мой чёрный сайт</h1>
+  <p>Просто, быстро и чёрно.</p>
+  <p><a href="mailto:you@example.com">Связаться</a></p>
+</body>
+</html>
